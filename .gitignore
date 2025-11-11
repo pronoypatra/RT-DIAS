@@ -1,0 +1,64 @@
+# Bytecode and compiled artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environments and local env files
+.env
+.venv/
+venv/
+env/
+fourth/
+
+# Data, datasets, and generated results
+data/
+results/
+logs/
+wandb/
+runs/
+outputs/
+checkpoints/
+tbgan_outputs/
+test_outputs/
+
+# Large model/artifact files
+*.pt
+*.pth
+*.pt.tar
+*.ckpt
+*.onnx
+*.pkl
+*.npz
+*.npy
+*.bin
+*.safetensors
+
+# Cache directories
+.cache/
+.huggingface/
+.hf_cache/
+transformers_cache/
+torch_cache/
+pip-wheel-metadata/
+pip-cache/
+
+# Node / frontend caches
+node_modules/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build / dist
+build/
+dist/
+
+# Editor / IDE
+.vscode/
+.cursor/
+.idea/
+
+

@@ -1,0 +1,37 @@
+{
+  "prompts": [
+    "older",
+    "younger",
+    "happy",
+    "surprised",
+    "angry",
+    "big eyes",
+    "thick eyebrows",
+    "smiling",
+    "sad",
+    "serious",
+    "male",
+    "female"
+  ],
+  "categories": {
+    "age": ["older", "younger"],
+    "emotion": ["happy", "surprised", "angry", "smiling", "sad", "serious"],
+    "features": ["big eyes", "thick eyebrows"],
+    "gender": ["male", "female"]
+  },
+  "descriptions": {
+    "older": "Make the face appear older",
+    "younger": "Make the face appear younger",
+    "happy": "Make the face appear happy",
+    "surprised": "Make the face appear surprised",
+    "angry": "Make the face appear angry",
+    "big eyes": "Make the eyes larger",
+    "thick eyebrows": "Make the eyebrows thicker",
+    "smiling": "Make the face smile",
+    "sad": "Make the face appear sad",
+    "serious": "Make the face appear serious",
+    "male": "Make the face appear more masculine",
+    "female": "Make the face appear more feminine"
+  }
+}
+
